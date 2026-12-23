@@ -1,0 +1,422 @@
+{
+  "popular": [
+    {
+      "id": 693134,
+      "title": "Dune : Deuxième partie",
+      "release_date": "2024-02-27",
+      "poster_path": "/iRNbRAIGQQr5diGnjpwJFm0dgt4.jpg",
+      "backdrop_path": "/87IVlclAfWL6mdicU1DDuxdwXwe.jpg",
+      "vote_average": 8.1,
+      "runtime": 165,
+      "genre_ids": [
+        878,
+        12
+      ],
+      "overview": "Sur Arrakis, Paul et Chani rejoignent la résistance des Fremen. À mesure que sa légende grandit, Paul redoute de provoquer la guerre qu’il entrevoit dans ses rêves.",
+      "logo_path": "/tzMKt98RSQFzQ3yuVqCEhAqcM3K.png",
+      "trailer_key": "oGimpDBwkFc"
+    },
+    {
+      "id": 414906,
+      "title": "The Batman",
+      "release_date": "2022-03-01",
+      "poster_path": "/t9JGg10CW1DzXEdWL54ewkUko6N.jpg",
+      "backdrop_path": "/rvtdN5XkWAfGX6xDuPL6yYS2seK.jpg",
+      "vote_average": 7.676,
+      "runtime": 175,
+      "genre_ids": [
+        80,
+        9648,
+        53
+      ],
+      "overview": "Un tueur laisse des énigmes à Batman sur les scènes de ses crimes. En suivant ses indices à travers Gotham, le justicier découvre un secret qui touche sa propre famille.",
+      "trailer_key": "adJ9r7V5GfA"
+    },
+    {
+      "id": 157336,
+      "title": "Interstellar",
+      "release_date": "2014-11-04",
+      "poster_path": "/1pnigkWWy8W032o9TKDneBa3eVK.jpg",
+      "backdrop_path": "/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
+      "vote_average": 8.495,
+      "runtime": 169,
+      "genre_ids": [
+        12,
+        18,
+        878
+      ],
+      "overview": "La Terre s’épuise. Cooper accepte de quitter ses enfants pour chercher une planète habitable de l’autre côté d’un trou de ver. Chaque heure passée en mission risque de lui coûter des années auprès d’eux.",
+      "trailer_key": "kTGDxqUowq4"
+    },
+    {
+      "id": 569094,
+      "title": "Spider-Man : Across the Spider-Verse",
+      "release_date": "2023-05-31",
+      "poster_path": "/hvfwCeSTgsExmz9l31dKkfR83DH.jpg",
+      "backdrop_path": "/kVd3a9YeLGkoeR50jGEXM6EqseS.jpg",
+      "vote_average": 8.343,
+      "runtime": 140,
+      "genre_ids": [
+        16,
+        28,
+        12,
+        878
+      ],
+      "overview": "Miles Morales retrouve Gwen Stacy et découvre une société de Spider-Men. Quand sa famille se retrouve menacée, Miles refuse de laisser les autres écrire son histoire.",
+      "trailer_key": "hrCX4trbaNE"
+    },
+    {
+      "id": 872585,
+      "title": "Oppenheimer",
+      "release_date": "2023-07-19",
+      "poster_path": "/boAUuJBeID7VNp4L7LNMQs8mfQS.jpg",
+      "backdrop_path": "/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg",
+      "vote_average": 8.023,
+      "runtime": 181,
+      "genre_ids": [
+        18,
+        36,
+        10752
+      ],
+      "overview": "Au milieu du désert du Nouveau-Mexique, Robert Oppenheimer réunit une équipe de scientifiques à Los Alamos. Après la guerre, ses choix et ses amitiés se retrouvent au cœur d’une enquête.",
+      "trailer_key": "CoXtvSRpHgM"
+    },
+    {
+      "id": 361743,
+      "title": "Top Gun : Maverick",
+      "release_date": "2022-05-21",
+      "poster_path": "/uuwi4wwG6HAHVqaEvJDx6gI773N.jpg",
+      "backdrop_path": "/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg",
+      "vote_average": 8.151,
+      "runtime": 130,
+      "genre_ids": [
+        28,
+        18
+      ],
+      "overview": "Maverick revient à Top Gun pour préparer de jeunes pilotes à une mission périlleuse. L’un d’eux est le fils de son ancien coéquipier.",
+      "trailer_key": "zFigV4UeRnw"
+    },
+    {
+      "id": 1184918,
+      "title": "Le Robot sauvage",
+      "release_date": "2024-09-12",
+      "poster_path": "/2IUCa73cvvIgZSiJcNtPBf4L5iF.jpg",
+      "backdrop_path": "/1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg",
+      "vote_average": 8.301,
+      "runtime": 102,
+      "genre_ids": [
+        10751,
+        16,
+        878,
+        12
+      ],
+      "overview": "Une tempête échoue un robot sur une île sauvage. Pour prendre soin d’un oison orphelin, Roz va devoir apprendre la langue et les habitudes des animaux.",
+      "trailer_key": "3iHLk8nHX80"
+    },
+    {
+      "id": 475557,
+      "title": "Joker",
+      "release_date": "2019-10-01",
+      "poster_path": "/tWjJ3ILjsbTwKgXxEv48QAbYZ19.jpg",
+      "backdrop_path": "/rlay2M5QYvi6igbGcFjq8jxeusY.jpg",
+      "vote_average": 8.11,
+      "runtime": 122,
+      "genre_ids": [
+        80,
+        53,
+        18
+      ],
+      "overview": "À Gotham, Arthur Fleck vit de petits spectacles et rêve d’une carrière d’humoriste. Les humiliations s’accumulent et son personnage de clown prend peu à peu le dessus.",
+      "trailer_key": "_LUWnjT3iks"
+    },
+    {
+      "id": 299534,
+      "title": "Avengers : Endgame",
+      "release_date": "2019-04-24",
+      "poster_path": "/kXsysJ7PcKL64YcnEm5bQJhuwDt.jpg",
+      "backdrop_path": "/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
+      "vote_average": 8.245,
+      "runtime": 181,
+      "genre_ids": [
+        12,
+        878,
+        28
+      ],
+      "overview": "Après la disparition de la moitié des êtres vivants, les Avengers survivants découvrent une occasion de revenir sur la victoire de Thanos.",
+      "trailer_key": "tfwI-6GZozI"
+    },
+    {
+      "id": 76341,
+      "title": "Mad Max : Fury Road",
+      "release_date": "2015-05-13",
+      "poster_path": "/oLy2V6AWSEfdPgKOtrSGnwB3Q2R.jpg",
+      "backdrop_path": "/uT895WNwm0aIJRtGizcQhrejWUo.jpg",
+      "vote_average": 7.644,
+      "runtime": 120,
+      "genre_ids": [
+        28,
+        12,
+        878
+      ],
+      "overview": "Max est capturé par les hommes d’Immortan Joe. Sa fuite croise celle de Furiosa, qui traverse le désert au volant d’un camion transportant de précieuses passagères.",
+      "trailer_key": "3rk7lkEUiuY"
+    }
+  ],
+  "top_rated": [
+    {
+      "id": 278,
+      "title": "Les Évadés",
+      "release_date": "1994-09-23",
+      "poster_path": "/t30GjttOdb5At1sYy8b3TOwFgWV.jpg",
+      "backdrop_path": "/kXfqcdQKsToO0OUXHcrrNCHDBzO.jpg",
+      "vote_average": 8.736,
+      "runtime": 140,
+      "genre_ids": [
+        18,
+        80
+      ],
+      "overview": "Condamné à perpétuité, Andy Dufresne arrive à Shawshank. Son amitié avec Red et son talent pour les chiffres vont changer la vie de la prison.",
+      "trailer_key": "UIzBz2hYnwc"
+    },
+    {
+      "id": 238,
+      "title": "Le Parrain",
+      "release_date": "1972-03-14",
+      "poster_path": "/k3uIbYtiuK8pwbCcbma29nTqmgG.jpg",
+      "backdrop_path": "/tSPT36ZKlP2WVHJLM4cQPLSzv3b.jpg",
+      "vote_average": 8.692,
+      "runtime": 175,
+      "genre_ids": [
+        18,
+        80
+      ],
+      "overview": "À New York, Michael Corleone s’est toujours tenu à l’écart des affaires de son père. Un attentat contre le patriarche le ramène au cœur du clan.",
+      "trailer_key": "bmtuIhesQWA"
+    },
+    {
+      "id": 155,
+      "title": "The Dark Knight : Le Chevalier noir",
+      "release_date": "2008-07-16",
+      "poster_path": "/pyNXnq8QBWoK3b37RS6C3axwUOy.jpg",
+      "backdrop_path": "/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
+      "vote_average": 8.542,
+      "runtime": 152,
+      "genre_ids": [
+        28,
+        53,
+        80
+      ],
+      "overview": "Batman, Gordon et Harvey Dent sont près de démanteler la pègre de Gotham. Le Joker décide de mettre leur alliance à l’épreuve.",
+      "trailer_key": "UMgb3hQCb08"
+    },
+    {
+      "id": 129,
+      "title": "Le Voyage de Chihiro",
+      "release_date": "2001-07-20",
+      "poster_path": "/12TAqK0AUgdcYE9ZYZ9r7ASbH5Q.jpg",
+      "backdrop_path": "/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg",
+      "vote_average": 8.536,
+      "runtime": 126,
+      "genre_ids": [
+        16,
+        10751,
+        14,
+        12
+      ],
+      "overview": "Pour sauver ses parents, Chihiro doit trouver un travail dans un établissement de bains fréquenté par les esprits et garder le souvenir de son véritable nom.",
+      "trailer_key": "Tny3gaN7CIA"
+    },
+    {
+      "id": 496243,
+      "title": "Parasite",
+      "release_date": "2019-05-30",
+      "poster_path": "/7hLSzZX2jROmEXz2aEoh6JKUFy2.jpg",
+      "backdrop_path": "/hiKmpZMGZsrkA3cdce8a7Dpos1j.jpg",
+      "vote_average": 8.489,
+      "runtime": 135,
+      "genre_ids": [
+        35,
+        53,
+        18
+      ],
+      "overview": "Un cours particulier ouvre à Ki-woo les portes d’une maison luxueuse. Bientôt, toute sa famille cherche à se faire embaucher par les propriétaires.",
+      "trailer_key": "_YD8WKEZaPo"
+    },
+    {
+      "id": 27205,
+      "title": "Inception",
+      "release_date": "2010-07-15",
+      "poster_path": "/aej3LRUga5rhgkmRP6XMFw3ejbl.jpg",
+      "backdrop_path": "/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
+      "vote_average": 8.373,
+      "runtime": 148,
+      "genre_ids": [
+        28,
+        878,
+        80
+      ],
+      "overview": "Cobb sait dérober des secrets dans les rêves. Pour retrouver ses enfants, il accepte une mission bien plus délicate qui consiste à semer une idée dans l’esprit d’un inconnu.",
+      "trailer_key": "9aijfXkbkXg"
+    },
+    {
+      "id": 550,
+      "title": "Fight Club",
+      "release_date": "1999-10-15",
+      "poster_path": "/t1i10ptOivG4hV7erkX3tmKpiqm.jpg",
+      "backdrop_path": "/c6OLXfKAk5BKeR6broC8pYiCquX.jpg",
+      "vote_average": 8.438,
+      "runtime": 139,
+      "genre_ids": [
+        18,
+        53
+      ],
+      "overview": "Un employé insomniaque rencontre Tyler Durden, un fabricant de savon. Leurs combats clandestins attirent de plus en plus d’adeptes.",
+      "trailer_key": "tZpXdiB_pg0"
+    },
+    {
+      "id": 680,
+      "title": "Pulp Fiction",
+      "release_date": "1994-09-10",
+      "poster_path": "/4TBdF7nFw2aKNM0gPOlDNq3v3se.jpg",
+      "backdrop_path": "/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
+      "vote_average": 8.479,
+      "runtime": 154,
+      "genre_ids": [
+        53,
+        80,
+        35
+      ],
+      "overview": "Deux tueurs à gages, un boxeur et un couple de braqueurs voient leurs trajectoires se croiser au fil de quelques journées mouvementées à Los Angeles.",
+      "trailer_key": "_H9ZgYyqZRc"
+    }
+  ],
+  "upcoming": [
+    {
+      "id": 98,
+      "title": "Gladiator",
+      "release_date": "2000-05-04",
+      "poster_path": "/3fDI4D5rWefyUs7kLcvyafwBEmZ.jpg",
+      "backdrop_path": "/hND7xAaxxBgaIspp9iMsaEXOSTz.jpg",
+      "vote_average": 8.2,
+      "runtime": 155,
+      "genre_ids": [
+        28,
+        18,
+        12
+      ],
+      "overview": "Trahi par le nouveau maître de Rome, le général Maximus est réduit en esclavage. L’arène lui offre une chance de retrouver l’homme qui a détruit sa famille.",
+      "trailer_key": "Nz5CnNHnpO8"
+    },
+    {
+      "id": 438631,
+      "title": "Dune",
+      "release_date": "2021-09-15",
+      "poster_path": "/qpyaW4xUPeIiYA5ckg5zAZFHvsb.jpg",
+      "backdrop_path": "/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
+      "vote_average": 7.789,
+      "runtime": 155,
+      "genre_ids": [
+        878,
+        12
+      ],
+      "overview": "La famille de Paul Atréides prend le contrôle d’Arrakis. Cette planète désertique abrite l’épice, une ressource indispensable aux voyages entre les étoiles.",
+      "trailer_key": "gHt8tCHbB2M"
+    },
+    {
+      "id": 502356,
+      "title": "Super Mario Bros., le film",
+      "release_date": "2023-04-05",
+      "poster_path": "/fWy0eCAlwqdBG2V1yXHhs03sCld.jpg",
+      "backdrop_path": "/9n2tJBplPbgR2ca05hS5CKXwP2c.jpg",
+      "vote_average": 7.575,
+      "runtime": 92,
+      "genre_ids": [
+        10751,
+        35,
+        12,
+        14,
+        16
+      ],
+      "overview": "Un tuyau mystérieux sépare deux frères plombiers. Pour retrouver Luigi, Mario traverse le Royaume Champignon en compagnie de la princesse Peach.",
+      "trailer_key": "DAwm8ioRRuU"
+    },
+    {
+      "id": 945961,
+      "title": "Alien : Romulus",
+      "release_date": "2024-08-13",
+      "poster_path": "/xmDypImhT0OOloQIj3JLslUrBw8.jpg",
+      "backdrop_path": "/iYqSQaWDttQIQzsxg9xHyg0bttG.jpg",
+      "vote_average": 7.154,
+      "runtime": 119,
+      "genre_ids": [
+        27,
+        878
+      ],
+      "overview": "De jeunes colons fouillent une station spatiale à l’abandon pour s’offrir un nouveau départ. Quelque chose vit encore à bord.",
+      "trailer_key": "dEGpLTxEHe8"
+    },
+    {
+      "id": 634649,
+      "title": "Spider-Man : No Way Home",
+      "release_date": "2021-12-15",
+      "poster_path": "/jwfDFqzxBkXC5bERBZrCEfK9iii.jpg",
+      "backdrop_path": "/iQFcwSGbZXMkeyKrxbPnwnRo5fl.jpg",
+      "vote_average": 7.942,
+      "runtime": 148,
+      "genre_ids": [
+        28,
+        12,
+        878
+      ],
+      "overview": "Le monde entier connaît désormais l’identité de Spider-Man. Pour retrouver une vie normale, Peter demande un sortilège au docteur Strange.",
+      "trailer_key": "o-qvJ2iUqvA"
+    },
+    {
+      "id": 671,
+      "title": "Harry Potter à l'école des sorciers",
+      "release_date": "2001-11-16",
+      "poster_path": "/fbxQ44VRdM2PVzHSNajUseUteem.jpg",
+      "backdrop_path": "/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
+      "vote_average": 7.9,
+      "runtime": 153,
+      "genre_ids": [
+        12,
+        14
+      ],
+      "overview": "Le jour de ses onze ans, Harry découvre qu’il est sorcier. Sa première année à Poudlard le mène sur la piste d’un objet jalousement gardé.",
+      "trailer_key": "P1BGgqhVGAI"
+    },
+    {
+      "id": 281957,
+      "title": "The Revenant",
+      "release_date": "2015-12-25",
+      "poster_path": "/AsDto68FNWNXD15Ov0yMXASJiSB.jpg",
+      "backdrop_path": "/hEQYZq2CDB2LSJVxxlazdBOKeyW.jpg",
+      "vote_average": 7.542,
+      "runtime": 157,
+      "genre_ids": [
+        37,
+        18,
+        12
+      ],
+      "overview": "Blessé par un ours puis abandonné par ses compagnons, Hugh Glass cherche à regagner seul un fort à travers les paysages enneigés de l’Ouest américain.",
+      "trailer_key": "E1jOiqbNTpo"
+    },
+    {
+      "id": 106646,
+      "title": "Le Loup de Wall Street",
+      "release_date": "2013-12-25",
+      "poster_path": "/dQIQZbJXn1pflQw3nwvXLJX0dHa.jpg",
+      "backdrop_path": "/7Nwnmyzrtd0FkcRyPqmdzTPppQa.jpg",
+      "vote_average": 8.027,
+      "runtime": 179,
+      "genre_ids": [
+        80,
+        18,
+        35
+      ],
+      "overview": "Jordan Belfort bâtit une fortune dans le courtage à New York. Les méthodes de son équipe attirent bientôt l’attention des enquêteurs fédéraux.",
+      "trailer_key": "8hXirt-nCN8"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+package io.github.cinea.catalog
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()
